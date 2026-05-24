@@ -1,0 +1,3 @@
+Zona Gamer es una aplicación que está orientada a ser una red social y; además, a ser un noticiario sobre las salidas de videojuegos y eventos sobre estos. 
+
+En la aplicación, no podrás estar sin registrar. Una vez lo estés, encontrarás dos opciones: usuario y admin. En usuario, se puede chatear con amigos, seguir usuarios, ver eventos y noticias, crear publicaciones, administrar su cuenta, crear comentarios, dar like, y editar y eliminar su publicación. Por otra parte, en admin, puedes crear noticias y eventos, editar y eliminar eventos, noticias y usuarios.
